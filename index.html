@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dhanushka Wijethunga</title>
-<meta name="claude:search" content="An academic personal homepage for a robotics researcher working on aerial vehicle autonomy. Visitors read a short biography, news, a publication and research projects listed with figures beside each entry, then experience, education, skills and honours. Clean single-column layout in the style of many university researcher pages. Also called a researcher profile, academic website or personal research page.">
 <meta name="description" content="Dhanushka Wijethunga: robotics engineer and MPhil researcher working on motion planning and model-predictive control for aerial robots.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,8 +58,8 @@ footer{max-width:860px;margin:0 auto;padding:28px 20px 48px;color:var(--muted);f
 
 <div class="intro">
 <div>
-<p>I am a robotics engineer working on autonomy for aerial vehicles. I am currently a Senior Mechatronic Engineer at <a href="#experience">Hype Insight</a>, where I work on LiDAR-based SLAM, 3D mapping and MPC-based planning for indoor autonomous flight, and a part-time MPhil student at the University of Ruhuna, advised by Dr. A.W.B.I. Annasiwaththa.</p>
-<p>Previously, I spent a year at Ceylon Agro Food Technologies working on heavy-lift agricultural drones and ArduPilot flight software. I received my BSc (Hons) in Mechanical and Manufacturing Engineering from the University of Ruhuna in 2025, where I was awarded the Gold Medal for Best Student in Undergraduate Projects.</p>
+<p>I am a robotics engineer working on autonomous multirotors, from the airframe and flight controller to planning and control. I am a Senior Mechatronic Engineer at <a href="#experience">Hype Insight</a>, where I work on LiDAR-based SLAM, 3D mapping and MPC-based planning for indoor autonomous flight. I am also a part-time MPhil student at the University of Ruhuna, supervised by Dr. A.W.B.I. Annasiwaththa.</p>
+<p>Before that, I spent a year at Ceylon Agro Food Technologies working on heavy-lift agricultural drones and ArduPilot firmware. I received my BSc (Hons) in Mechanical and Manufacturing Engineering from the University of Ruhuna in 2025, with the Gold Medal for Best Student in Undergraduate Projects and my department's Best Undergraduate Researcher award.</p>
 <p class="links"><a href="https://www.linkedin.com/in/dhanushka-wijethunge/">LinkedIn</a> &nbsp;/&nbsp; <a href="https://doi.org/10.4038/engineer.v59i3.7764">Publication</a> &nbsp;/&nbsp; <a href="#research">Research</a></p>
 </div>
 <img src="assets/headshot.jpg" alt="Photo of Dhanushka Wijethunga" width="210" height="210">
@@ -75,14 +74,14 @@ footer{max-width:860px;margin:0 auto;padding:28px 20px 48px;color:var(--muted);f
 </ul>
 
 <h2 id="research">Research</h2>
-<p class="lead">I'm interested in motion planning and model-predictive control for aerial robots, with an emphasis on controllers that stay safe under model mismatch, disturbances and faults, and on validating them rigorously in simulation before flight. Representative work is below; highlighted entries are the ones I'm most excited about.</p>
+<p class="lead">I work on motion planning and model-predictive control for aerial robots. I want controllers that stay safe under model mismatch, disturbances and faults, and I test them in simulation before they fly. The highlighted entries are the ones I care about most.</p>
 
 <div class="entry hl">
 <figure><a href="assets/fig-mphil.jpg"><img src="assets/fig-mphil.jpg" alt="Block diagram of the Gazebo, ROS 2 and PX4 simulation, above plots of horizontal offset and height above the moving deck during descent" width="900" height="863" loading="lazy"></a><figcaption>Simulation architecture, and descents onto a deck moving at 0.5 to 2 m/s.</figcaption></figure>
 <div>
 <span class="title">Autonomous Quadrotor Landing on a Moving Vehicle</span>
 <div class="venue">MPhil research, University of Ruhuna, 2026 to present <b>(in progress)</b></div>
-<p>A robust tube nonlinear MPC landing controller that respects actuator and state constraints and remains robust to model mismatch and disturbances, combined with vision-based tracking of the landing deck. I built the ROS 2 and PX4 toolchain around an error-state MPC solved with OSQP. In Gazebo software-in-the-loop simulation, the quadrotor lands on a deck moving at up to 2 m/s, including while the deck accelerates and decelerates. Hardware experiments on a custom quadrotor and moving platform are next.</p>
+<p>I am developing a robust tube nonlinear MPC landing controller that respects actuator and state constraints and copes with model mismatch and disturbances, with vision-based tracking of the landing deck. So far I have built the ROS 2 and PX4 toolchain around an error-state MPC solved with OSQP. In Gazebo simulation, the quadrotor lands on a deck moving at up to 2 m/s, including while the deck speeds up and slows down. Hardware tests on a custom quadrotor and moving platform come next.</p>
 </div>
 </div>
 
@@ -93,7 +92,7 @@ footer{max-width:860px;margin:0 auto;padding:28px 20px 48px;color:var(--muted);f
 <div class="authors">A.W.B.I. Annasiwaththa, R.M.A.S. Wijerathna, <b>W.M.D.B. Wijethunga</b>, R.M.S.S. Bandara, A.V.K. Croos</div>
 <div class="venue">ENGINEER, Journal of the Institution of Engineers, Sri Lanka, 59(3), 2026 <b>(Gold Medal project)</b></div>
 <div class="lnk"><a href="https://doi.org/10.4038/engineer.v59i3.7764">paper</a></div>
-<p>A small fixed-wing aircraft takes off vertically and transitions to forward flight using only its regular control surfaces, with no additional lift motors. We added a new flight mode to the ArduPlane firmware, running on a Matek F405 Wing V2 flight controller, and demonstrated vertical take-off and transition in a test flight.</p>
+<p>A small fixed-wing aircraft takes off vertically and switches to forward flight using only its standard control surfaces, with no extra lift motors. We added a flight mode to the ArduPlane firmware, ran it on a Matek F405 Wing V2 flight controller, and showed vertical take-off and transition in a test flight.</p>
 </div>
 </div>
 
@@ -102,16 +101,16 @@ footer{max-width:860px;margin:0 auto;padding:28px 20px 48px;color:var(--muted);f
 <div>
 <span class="title">Zero-Power Levitation of a Steel Sphere with a Hybrid Electromagnet</span>
 <div class="venue">Undergraduate project, University of Ruhuna, 2023 <b>(modelling and simulation)</b></div>
-<p>Design and control of a one-degree-of-freedom hybrid electromagnetic suspension. Magnetic finite-element analysis in JMAG Designer informed a model that I identified and controlled in MATLAB/Simulink. In simulation, the system levitates a 1.15 kg SS400 steel sphere at a 4.3 mm air gap, reaches steady state within 4 s even with an external load of 90% of the sphere's weight, and draws a negligible amount of power at steady state.</p>
+<p>I designed and controlled a one-degree-of-freedom hybrid electromagnetic suspension. I used magnetic finite-element analysis in JMAG Designer to build the model, then identified and controlled it in MATLAB/Simulink. In simulation, it holds a 1.15 kg SS400 steel sphere at a 4.3 mm air gap, settles within 4 s even with an added load of 90% of the sphere's weight, and draws almost no power at steady state.</p>
 </div>
 </div>
 
 <div class="entry">
 <figure class="none" aria-hidden="true"></figure>
 <div>
-<span class="title">Planning, Control and Validation for an Indoor Autonomous Quadrotor</span>
+<span class="title">Autonomy for an Indoor Quadrotor</span>
 <div class="venue">Hype Insight, 2026 to present</div>
-<p>As the sole engineer on an indoor autonomy programme, I took the system from an open brief to a validated autonomy stack: airframe and PX4 configuration, and a ROS 2 stack for LiDAR-based SLAM, 3D mapping, path planning and model-predictive control, with simulation-based validation and fault injection. Project details are confidential.</p>
+<p>I am the only engineer on this project and took it from an open brief to a working autonomy stack. I set up the airframe and PX4, and wrote a ROS 2 stack for LiDAR-based SLAM, 3D mapping, path planning and model-predictive control. Every change is tested in simulation before it reaches the aircraft. Project details are confidential.</p>
 </div>
 </div>
 
@@ -120,7 +119,7 @@ footer{max-width:860px;margin:0 auto;padding:28px 20px 48px;color:var(--muted);f
 <div>
 <span class="title">Heavy-Lift Agricultural Drones for Tea Estates</span>
 <div class="venue">Industrial R&amp;D, Ceylon Agro Food Technologies, 2025 to 2026</div>
-<p>Integrated a custom ArduPilot flight controller on a 70 kg heavy-lift drone and flight-tested it; integrated a 360° LiDAR directly in ArduCopter firmware for tree clearance without a companion computer; tuned, calibrated and validated spraying drones in up-country tea estates; designed the collection box, quick-unload mechanism and leaf conveyor of the first tea harvester; and led the concept and system architecture of a combined harvester and sprayer drone.</p>
+<p>I fitted a custom ArduPilot flight controller to a 70 kg heavy-lift drone and flight-tested it, and added a 360° LiDAR to the ArduCopter firmware so the drone could keep clear of trees without a companion computer. I tuned, calibrated and tested spraying drones in up-country tea estates, designed the collection box, quick-unload mechanism and leaf conveyor of the first tea harvester, and led the concept and system design of a combined harvester and sprayer drone.</p>
 </div>
 </div>
 
@@ -129,7 +128,7 @@ footer{max-width:860px;margin:0 auto;padding:28px 20px 48px;color:var(--muted);f
 <div>
 <span class="title">Modelling and Control of a Two-Wheel Balancing Robot</span>
 <div class="venue">Undergraduate project, University of Ruhuna</div>
-<p>A SolidWorks model simulated in MATLAB/Simulink, with two PID loops regulating inclination and yaw, and references that can be changed while the simulation runs.</p>
+<p>I modelled the robot in SolidWorks and simulated it in MATLAB/Simulink, with two PID loops for tilt and yaw. The references can be changed while the simulation runs.</p>
 </div>
 </div>
 
@@ -143,22 +142,23 @@ footer{max-width:860px;margin:0 auto;padding:28px 20px 48px;color:var(--muted);f
 
 <h2>Education</h2>
 <div class="rows">
-<div class="row"><div class="d">2026 to present</div><div><b>MPhil</b> (part-time), University of Ruhuna<br>Advisor: Dr. A.W.B.I. Annasiwaththa</div></div>
+<div class="row"><div class="d">2026 to present</div><div><b>MPhil</b> (part-time), University of Ruhuna<br>Supervisor: Dr. A.W.B.I. Annasiwaththa</div></div>
 <div class="row"><div class="d">2020 to 2025</div><div><b>BSc (Hons) Mechanical and Manufacturing Engineering</b>, University of Ruhuna<br>Second Class Upper</div></div>
 </div>
 
 <h2>Skills</h2>
 <div class="rows">
 <div class="row"><div class="d">Mapping and estimation</div><div>LiDAR-inertial SLAM (FAST-LIO2), Livox Mid-360, OctoMap</div></div>
-<div class="row"><div class="d">Planning and control</div><div>JPS3D path planning, model predictive control (OSQP), robust tube NMPC</div></div>
+<div class="row"><div class="d">Planning and control</div><div>JPS3D path planning, trajectory optimisation, model predictive control, OSQP</div></div>
 <div class="row"><div class="d">Perception</div><div>Semantic segmentation (SegFormer)</div></div>
-<div class="row"><div class="d">Robotics software</div><div>ROS 2, PX4, ArduPilot, Gazebo</div></div>
-<div class="row"><div class="d">Modelling</div><div>MATLAB/Simulink, JMAG Designer</div></div>
+<div class="row"><div class="d">Robotics software</div><div>ROS 2, PX4, ArduPilot, Gazebo, C++, Python</div></div>
+<div class="row"><div class="d">Modelling and design</div><div>MATLAB/Simulink, JMAG Designer, SolidWorks</div></div>
 </div>
 
 <h2>Honours and certificates</h2>
 <div class="rows">
 <div class="row"><div class="d">2025</div><div>Gold Medal for Best Student in Undergraduate Projects, University of Ruhuna</div></div>
+<div class="row"><div class="d"></div><div>Best Undergraduate Researcher, Department of Mechanical and Manufacturing Engineering, University of Ruhuna</div></div>
 <div class="row"><div class="d">Sep 2025</div><div>Associate Member, Institution of Engineers Sri Lanka</div></div>
 <div class="row"><div class="d">Jan 2025</div><div>Robotics: Aerial Robotics, University of Pennsylvania (Coursera)</div></div>
 </div>
